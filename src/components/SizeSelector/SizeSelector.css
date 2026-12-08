@@ -1,0 +1,56 @@
+.size-selector {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.size-selector legend {
+  margin-bottom: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.size-selector__opcoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.size-selector label {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 44px;
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  background: var(--cor-superficie);
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+
+.size-selector label:hover {
+  border-color: var(--cor-primaria);
+}
+
+.size-selector label.ativo {
+  border-color: var(--cor-primaria);
+  background: var(--cor-primaria);
+  color: #fff;
+}
+
+.size-selector label:has(input:focus-visible) {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 2px;
+}
+
+.size-selector input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.size-selector:disabled label {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

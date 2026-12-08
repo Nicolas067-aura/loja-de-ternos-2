@@ -1,0 +1,48 @@
+.footer {
+  margin-top: 40px;
+  padding: 32px 0 24px;
+  background: var(--cor-primaria);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer__beneficios {
+  display: grid;
+  gap: 20px;
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+}
+
+.footer__beneficios li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer__beneficios svg {
+  flex-shrink: 0;
+  color: var(--cor-destaque);
+}
+
+.footer__beneficios strong {
+  display: block;
+  color: #fff;
+}
+
+.footer__beneficios span {
+  font-size: 0.875rem;
+}
+
+.footer__copy {
+  margin: 0;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .footer__beneficios {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

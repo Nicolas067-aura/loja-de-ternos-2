@@ -1,0 +1,36 @@
+.cart {
+  display: grid;
+  gap: 24px;
+}
+
+.cart__lista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cart__rodape {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.cart__limpar {
+  border: 0;
+  background: none;
+  color: var(--cor-suave);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.cart__limpar:hover {
+  color: var(--cor-erro);
+}
+
+@media (min-width: 900px) {
+  .cart {
+    grid-template-columns: 1fr 340px;
+    align-items: start;
+  }
+}

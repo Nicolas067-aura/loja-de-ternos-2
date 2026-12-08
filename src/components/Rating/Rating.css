@@ -1,0 +1,15 @@
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--cor-suave);
+}
+
+.rating__estrelas {
+  background: linear-gradient(90deg, var(--cor-destaque) var(--preenchido), #d8d2c6 var(--preenchido));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: 1px;
+}

@@ -1,0 +1,11 @@
+.offline-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #fff4d6;
+  color: #6b4e00;
+  font-size: 0.875rem;
+  text-align: center;
+}

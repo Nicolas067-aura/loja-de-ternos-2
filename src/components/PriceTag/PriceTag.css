@@ -1,0 +1,24 @@
+.price-tag {
+  display: flex;
+  flex-direction: column;
+}
+
+.price-tag__antigo {
+  font-size: 0.8rem;
+  color: var(--cor-suave);
+  text-decoration: line-through;
+}
+
+.price-tag__atual {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--cor-primaria);
+}
+
+.price-tag--grande .price-tag__antigo {
+  font-size: 1rem;
+}
+
+.price-tag--grande .price-tag__atual {
+  font-size: 2rem;
+}

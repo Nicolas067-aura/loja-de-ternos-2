@@ -1,0 +1,15 @@
+.catalog__cabecalho {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.catalog__cabecalho h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.catalog__cabecalho span {
+  color: var(--cor-suave);
+}

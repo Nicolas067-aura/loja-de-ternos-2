@@ -1,0 +1,125 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  height: var(--altura-header);
+  background: var(--cor-primaria);
+  color: #fff;
+}
+
+.header__conteudo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 100%;
+}
+
+.header__menu-btn {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.header__logo {
+  font-family: var(--fonte-titulo);
+  font-size: 1.3rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.header__logo span {
+  color: var(--cor-destaque);
+}
+
+.header__nav {
+  position: absolute;
+  top: var(--altura-header);
+  left: 0;
+  right: 0;
+  display: none;
+  flex-direction: column;
+  padding: 8px 16px 16px;
+  background: var(--cor-primaria);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.header__nav--aberto {
+  display: flex;
+}
+
+.header__nav a {
+  padding: 12px 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+}
+
+.header__nav a.active,
+.header__nav a:hover {
+  color: var(--cor-destaque);
+}
+
+.header__acoes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.header__carrinho {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+}
+
+.header__carrinho:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.header__badge {
+  position: absolute;
+  top: 0;
+  right: -2px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 10px;
+  background: var(--cor-destaque);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: center;
+}
+
+@media (min-width: 900px) {
+  .header__menu-btn {
+    display: none;
+  }
+
+  .header__nav {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    gap: 28px;
+    margin-left: 40px;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  .header__nav a {
+    padding: 0;
+    border: 0;
+  }
+}
